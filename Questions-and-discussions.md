@@ -1,7 +1,4 @@
-### Broad question to think about / prove
-
-
-Grouping of papers / presentations:
+### Grouping of papers / presentations:
 
 1) Elon paper must be read first. Contains conjectures that we would like to prove.
 
