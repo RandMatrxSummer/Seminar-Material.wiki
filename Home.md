@@ -24,6 +24,6 @@ new ideas to solve problems....
 
 ### The Schedule [with abstracts](https://github.com/RandMatrxSummer/Reading-material/wiki/Description-of-talks)
 
-1) May 16 - Mustazee Rahman and Alan Edelman (topic TBA).
+1) May 16 - Mustazee Rahman and Alan Edelman
 
 
