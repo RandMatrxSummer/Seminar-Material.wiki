@@ -1,4 +1,4 @@
-# Use this wiki for discussions and to schedule talks.
+## Use wiki for discussions and to schedule talks.
 
 ### Basic seminar information:
 
