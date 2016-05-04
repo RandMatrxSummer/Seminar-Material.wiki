@@ -2,8 +2,9 @@
 
 ### Basic seminar information:
 
-*Meeting time: MW 11:00 - 1:00.
-*Meeting location: 2-255
+* Meeting time: MW 11:00 - 1:00.
+
+* Meeting location: 2-255
 
 ### First meeting: May 16, Speaker: Mustazee Rahman.
 
