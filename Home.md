@@ -12,7 +12,7 @@
 This will be a focused learning seminar on random matrices.
 We are going to read papers with the hope of applying techniques
 to particular random matrix questions. Ideally, we break up into
-groups to work though these papers together.
+groups to work though papers together.
 
 There will be weekly talks - more or less - over the summer.
 Missing some talks will not be a barrier to participation.
