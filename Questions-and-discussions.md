@@ -1,6 +1,8 @@
 ### Broad question to think about / prove
 
 
+Grouping of papers / presentations:
+
 1) Elon paper must be read first. Contains conjectures that we would like to prove.
 
 2) The Bordenave and Klein papers should be read together.
