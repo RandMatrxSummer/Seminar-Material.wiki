@@ -2,9 +2,9 @@
 
 ### Basic seminar information:
 
-* Meeting time: MW 11:00 - 1:00.
+* Time: MW 11:00 - 1:00; May - August.
 
-* Meeting location: 2-255
+* Location: 2-255
 
 ### First meeting: May 16
 ### The plan
