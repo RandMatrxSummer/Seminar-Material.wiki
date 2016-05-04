@@ -20,7 +20,7 @@ explain important ideas, including details, and go over proofs.
 The audience should ask questions to make sure that the material is clear.
 At the end of the day, we want to understand new ideas to solve problems....
 
-### The Schedule
+### The Schedule [with abstracts](https://github.com/RandMatrxSummer/Reading-material/wiki/Description-of-talks)
 
 1) May 16 - Mustazee Rahman on TBA.
 
