@@ -19,7 +19,7 @@ Missing some talks should not be a barrier to participation.
 The talks are suppose to be VERY engaging. Speakers should speak
 slowly, explain important ideas, include details, and go over
 proofs. Audience should ask plenty of questions to make sure the
-material is clear. At the end of the day, we want to understand
+material is clear. At the end of the day we want to understand
 new ideas to solve problems....
 
 ### The Schedule [with abstracts](https://github.com/RandMatrxSummer/Reading-material/wiki/Description-of-talks)
