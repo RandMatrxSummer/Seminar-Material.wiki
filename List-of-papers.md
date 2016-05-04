@@ -16,11 +16,17 @@
 
 ### Shape of eigenvectors of RRG
 
+* Elon - [Eigenvector of discrete Laplacian on regular graphs - a statistical approach]
+(https://github.com/RandMatrxSummer/Seminar-Material/blob/master/Elon_eigenvectorshape.pdf)
+
 * Brooks, Le Masson, Lindenstrauss - [Quantum ergodicity and averaging operators on the sphere]
 (https://github.com/RandMatrxSummer/Seminar-Material/blob/master/Brooks%2CLindenstrauss%2CMasson.pdf)
 
 * Brooks, Lindenstrauss - [Non-localization of eigenfunctions on large regular graphs]
 (https://github.com/RandMatrxSummer/Seminar-Material/blob/master/Brooks%2CLindenstrauss_RRGdecol.pdf)
 
-* Elon - [Eigenvector of discrete Laplacian on regular graphs - a statistical approach]
-(https://github.com/RandMatrxSummer/Seminar-Material/blob/master/Elon_eigenvectorshape.pdf)
+* Anantharaman, Le Masson - [Quantum ergodicity on large regular graphs]
+(https://github.com/RandMatrxSummer/Seminar-Material/blob/master/Anantharaman%2CMasson_QUERRG.pdf)
+
+* Anantharaman, Backer - [Quantum ergodicuty and beyond (survey + figures)]
+(https://github.com/RandMatrxSummer/Seminar-Material/blob/master/QUEsurvey.pdf)
