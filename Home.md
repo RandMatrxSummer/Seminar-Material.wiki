@@ -24,6 +24,6 @@ ideas in order to solve problems....
 
 ### Schedule [with abstracts](https://github.com/RandMatrxSummer/Reading-material/wiki/Description-of-talks)
 
-1) May 16 - Alan Edelman and Mustazee Rahman 
+* May 16 - Alan Edelman and Mustazee Rahman 
 
 
