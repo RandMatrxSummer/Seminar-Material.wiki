@@ -6,7 +6,8 @@
 
 * Location: 2-255
 
-### First meeting: May 16
+* **First meeting: May 16**
+
 ### The plan
 
 This will be a focused learning seminar on random matrices.
