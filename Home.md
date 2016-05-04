@@ -22,7 +22,7 @@ proofs. Audience should ask plenty of questions to make sure the
 material is clear. At the end of the day we want to understand
 ideas in order to solve problems....
 
-### The Schedule [with abstracts](https://github.com/RandMatrxSummer/Reading-material/wiki/Description-of-talks)
+### Schedule [with abstracts](https://github.com/RandMatrxSummer/Reading-material/wiki/Description-of-talks)
 
 1) May 16 - Alan Edelman and Mustazee Rahman 
 
