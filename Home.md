@@ -9,7 +9,7 @@
 ### First meeting: May 16
 ### The plan
 
-This is going to be a focused learning seminar on random matrices.
+This will be a focused learning seminar on random matrices.
 We are going to read papers with the hope of applying techniques
 to particular random matrix questions. Ideally, we break up into
 groups to work though these papers together.
