@@ -6,8 +6,7 @@
 
 * Meeting location: 2-255
 
-### First meeting: May 16, Speaker: Mustazee Rahman.
-
+### First meeting: May 16
 ### The plan
 
 This is going to be a focused learning seminar on random matrices.
