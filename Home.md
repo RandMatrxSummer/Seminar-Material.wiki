@@ -4,9 +4,9 @@
 
 * Time: MW 11:00 - 1:00; May - August.
 
-* Location: 2-255
+* Location: 2-361 until June 6, 2-255 afterwards.
 
-* **First meeting: May 16**
+* **Next meeting: May 23**
 
 ### The plan
 
@@ -26,5 +26,7 @@ ideas in order to solve problems....
 ### Schedule [with abstracts](https://github.com/RandMatrxSummer/Reading-material/wiki/Description-of-talks)
 
 * May 16 - Alan Edelman and Mustazee Rahman 
+
+* May 23 - Michael Lacroix
 
 
