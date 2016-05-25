@@ -6,7 +6,7 @@
 
 * Location: 2-361 until June 6, 2-255 afterwards.
 
-* **Next meeting: May 23**
+* **Next meeting: May 30**
 
 ### The plan
 
@@ -28,5 +28,7 @@ ideas in order to solve problems....
 * May 16 - Alan Edelman and Mustazee Rahman 
 
 * May 23 - Michael Lacroix
+
+* May 30 - Mustazee Rahman
 
 
