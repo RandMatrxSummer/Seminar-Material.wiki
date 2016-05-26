@@ -6,6 +6,6 @@ Topic: Introduction and problems
 
 Topic: Jack polynomials
 
-**3) May 30, Mustazee Rahman**
+**3) June 1, Mustazee Rahman**
 
 Topic: Random Schrodinger Operators
