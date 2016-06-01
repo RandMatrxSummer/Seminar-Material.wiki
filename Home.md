@@ -4,9 +4,9 @@
 
 * Time: MW 11:00 - 1:00; May - August.
 
-* Location: 2-361 until June 6, 2-255 afterwards.
+* Location: 2-361
 
-* **Next meeting: June 1st (Wednesday)**
+* **Next meeting: June 8th (Wednesday)**
 
 ### The plan
 
@@ -30,5 +30,7 @@ ideas in order to solve problems....
 * May 23 - Michael Lacroix
 
 * June 1 - Mustazee Rahman
+
+* June 8 - Florent Bekerman
 
 
