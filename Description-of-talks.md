@@ -9,3 +9,7 @@ Topic: Jack polynomials
 **3) June 1, Mustazee Rahman**
 
 Topic: Random Schrodinger Operators
+
+**4) June 8, Florent Bekerman**
+
+Topic: Transport methods in RMT
