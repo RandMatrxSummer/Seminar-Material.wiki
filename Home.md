@@ -33,4 +33,6 @@ ideas in order to solve problems....
 
 * June 8 - Florent Bekerman
 
+* June 13 - Book stuff and ??
+
 
