@@ -2,11 +2,11 @@
 
 ### Basic seminar information:
 
-* Time: MW 11:00 - 1:00; May - August.
+* Time: MW 11:00 - 12:00; May - August.
 
 * Location: 2-361
 
-* **Next meeting: June 8th (Wednesday)**
+* **Next meeting: June 13th (Monday)**
 
 ### The plan
 
@@ -33,6 +33,6 @@ ideas in order to solve problems....
 
 * June 8 - Florent Bekerman
 
-* June 13 - Book stuff and ??
+* June 13 - Book stuff (11:00 - 12:00)
 
 
