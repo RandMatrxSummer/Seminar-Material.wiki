@@ -14,6 +14,6 @@ Topic: Random Schrodinger Operators
 
 Topic: Transport methods in RMT
 
-** 5) June 20, Anuram Makur**
+**5) June 20, Anuram Makur**
 
 Topic: The circular law
