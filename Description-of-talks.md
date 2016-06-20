@@ -13,3 +13,7 @@ Topic: Random Schrodinger Operators
 **4) June 8, Florent Bekerman**
 
 Topic: Transport methods in RMT
+
+** 5) June 20, Anuram Makur**
+
+Topic: The circular law
