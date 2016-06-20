@@ -6,7 +6,7 @@
 
 * Location: 2-361
 
-* **Next meeting: June 13th (Monday)**
+* **Next meeting: July 11 (Monday)**
 
 ### The plan
 
@@ -34,5 +34,7 @@ ideas in order to solve problems....
 * June 8 - Florent Bekerman
 
 * June 13 - Book stuff (11:00 - 12:00)
+
+* June 20 - Anuram Makur
 
 
